@@ -6,6 +6,8 @@
 <title>Arry Smivvers Studios · Spiele &amp; Werkzeuge für den Browser</title>
 <meta name="description" content="13 Browser-Spiele und Werkzeuge von Arry Smivvers Studios: 3D-Shooter, Yosemite-Rallye, Blockout 3D, Pinball, Markdown-Editor, QR-Generator und mehr. Ohne Installation spielbar.">
 <meta name="theme-color" content="#06070b">
+<meta name="ai-generated" content="true">
+<meta name="generator" content="KI-generiert mit Claude Code (Anthropic)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Arry Smivvers Studios">
 <meta property="og:description" content="Spiele &amp; Werkzeuge, gebaut für den Browser. Ohne Installation, sofort spielbar.">
@@ -218,6 +220,12 @@ footer{margin-top:clamp(100px,14vw,180px);border-top:1px solid var(--line);posit
 .outro h2 em{font-style:normal;color:var(--accent)}
 .fine{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:26px 0 40px;border-top:1px solid var(--line);color:var(--dim);font-size:13.5px}
 .fine a{color:var(--muted)}
+.hero-tags{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.ai-tag{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:5px 11px;border:1px solid var(--line);border-radius:999px;min-height:28px;display:inline-flex;align-items:center}
+.ai-tag::before{content:"✦";margin-right:7px;color:var(--accent)}
+.ai-tag:hover,.ai-tag:focus-visible{color:var(--text,#fff);border-color:var(--muted)}
+.ai-note{flex-basis:100%;order:-1;margin:0;max-width:80ch;line-height:1.55}
+.ai-note b{color:var(--muted);font-weight:600}
 
 /* ---------- DIALOG ---------- */
 dialog{border:0;padding:0;background:transparent;color:var(--text);max-width:none;max-height:none}
@@ -298,7 +306,7 @@ dialog::backdrop{background:rgba(3,4,7,.72);backdrop-filter:blur(10px);-webkit-b
   <section class="hero" aria-labelledby="h1">
     <div class="mosaic" id="mosaic" aria-hidden="true"></div>
     <div class="wrap inner">
-      <span class="eyebrow"><span class="dot"></span><span id="liveCount">13</span> Projekte live auf GitHub Pages</span>
+      <div class="hero-tags"><span class="eyebrow"><span class="dot"></span><span id="liveCount">13</span> Projekte live auf GitHub Pages</span><a class="ai-tag" href="#ki-hinweis" title="Diese Seite wurde mit KI erstellt">KI-generiert</a></div>
       <h1 id="h1"><span class="line"><span>Spiele &amp; Tools,</span></span><span class="line"><span><em>direkt</em> im Browser.</span></span></h1>
       <div class="hero-foot">
         <div>
@@ -387,6 +395,7 @@ dialog::backdrop{background:rgba(3,4,7,.72);backdrop-filter:blur(10px);-webkit-b
   </div>
   <div class="wrap fine">
     <span>© 2026 Arry Smivvers Studios · Screenshots aufgenommen am 01.12.2026</span>
+    <p class="ai-note" id="ki-hinweis"><b>KI-Hinweis:</b> Texte, Gestaltung und Code dieser Seite wurden mit KI erstellt (Claude Code von Anthropic). Die Vorschaubilder sind echte, automatisiert aufgenommene Screenshots der Projekte, keine KI-generierten Bilder.</p>
     <span>Schriften: Bricolage Grotesque &amp; JetBrains Mono (SIL OFL), lokal eingebunden · keine Tracker, keine Cookies</span>
   </div>
 </footer>
