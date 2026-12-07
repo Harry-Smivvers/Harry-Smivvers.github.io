@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Arry Smivvers Studios · Spiele &amp; Werkzeuge für den Browser</title>
-<meta name="description" content="13 Browser-Spiele und Werkzeuge von Arry Smivvers Studios: 3D-Shooter, Yosemite-Rallye, Tiefenblock 3D, Pinball, Markdown-Editor, QR-Generator und mehr. Ohne Installation spielbar.">
+<title>Arry Smivvers Studios · Tools &amp; Spiele direkt im Browser</title>
+<meta name="description" content="Werkzeuge und Spiele von Arry Smivvers Studios, direkt im Browser: Markdown-Editor, QR-Code-Generator, Emoji-Suche, Stoppuhr, Sonnenzeit und dazu 8 Spiele. Ohne Installation.">
 <meta name="theme-color" content="#06070b">
 <meta name="ai-generated" content="true">
 <meta name="generator" content="KI-generiert mit Claude Code (Anthropic)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Arry Smivvers Studios">
-<meta property="og:description" content="Spiele &amp; Werkzeuge, gebaut für den Browser. Ohne Installation, sofort spielbar.">
+<meta property="og:description" content="Tools &amp; Spiele, direkt im Browser. Ohne Installation, sofort einsatzbereit.">
 <meta property="og:image" content="https://harry-smivvers.github.io/images/og.jpg">
 <meta property="og:url" content="https://harry-smivvers.github.io/">
 <meta name="twitter:card" content="summary_large_image">
@@ -121,32 +121,10 @@ section{position:relative}
 .sec-head p{max-width:42ch;color:var(--muted);margin:0}
 .idx{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.12em}
 
-/* ---------- FEATURED ---------- */
-.feat-list{display:grid;gap:28px}
-.feat{position:sticky;top:96px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);border:1px solid var(--line2);border-radius:28px;overflow:hidden;background:var(--surface);min-height:min(76vh,680px);box-shadow:0 -30px 80px -20px rgba(0,0,0,.8);transform-origin:50% 0}
-.feat:nth-child(2){top:116px}.feat:nth-child(3){top:136px}
-.feat .media{position:relative;overflow:hidden;background:#000}
-.feat .media > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s,transform 1.6s var(--ease)}
-.feat .media > img:not(.on){opacity:0}
-.feat:hover .media > img.on{transform:scale(1.035)}
-.feat .media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,var(--surface));pointer-events:none}
-.feat .thumbs{position:absolute;left:18px;bottom:18px;display:flex;gap:8px;z-index:2}
-.feat .thumbs button{width:74px;aspect-ratio:16/10;border-radius:10px;overflow:hidden;border:2px solid rgba(255,255,255,.18);padding:0;cursor:pointer;background:#000;opacity:.7;transition:opacity .2s,border-color .2s,transform .2s}
-.feat .thumbs button img{width:100%;height:100%;object-fit:cover}
-.feat .thumbs button[aria-pressed=true]{opacity:1;border-color:var(--c)}
-.feat .thumbs button:hover{opacity:1;transform:translateY(-2px)}
-.feat .body{padding:clamp(26px,3.4vw,48px);display:flex;flex-direction:column;gap:18px;position:relative}
-.feat .body::before{content:"";position:absolute;width:380px;height:380px;right:-140px;top:-140px;border-radius:50%;background:radial-gradient(var(--c),transparent 65%);opacity:.18;pointer-events:none}
-.feat .no{font-family:var(--mono);font-size:13px;color:var(--muted);letter-spacing:.1em}
-.feat h3{font-size:clamp(36px,4.4vw,64px);line-height:.95;letter-spacing:-.03em;margin:0;font-weight:700;font-variation-settings:"opsz" 96;font-stretch:94%}
-.feat .tag{color:var(--c);font-weight:600;font-size:18px;margin:-6px 0 0}
-.feat p.desc{margin:0;color:#c3c7d3}
 .facts{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px;color:#b5bac8}
 .facts li{display:flex;gap:12px;align-items:baseline}
 .facts li::before{content:"";flex:none;width:6px;height:6px;border-radius:2px;background:var(--c);transform:translateY(-2px)}
-.feat .actions{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
 .btn.c{background:var(--c);color:#07080b;border-color:transparent}
-@media (max-width:980px){.feat{grid-template-columns:1fr;position:relative;top:auto!important;min-height:0}.feat .media{aspect-ratio:16/10}.feat .media::after{background:linear-gradient(180deg,transparent 60%,var(--surface))}}
 
 /* ---------- FILTERS ---------- */
 .toolbar{position:sticky;top:84px;z-index:20;display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px;margin-bottom:28px;border:1px solid var(--line);border-radius:999px;background:rgba(10,12,18,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
@@ -284,7 +262,7 @@ dialog::backdrop{background:rgba(3,4,7,.72);backdrop-filter:blur(10px);-webkit-b
   h1 .line > span{transform:none}
   .rv{opacity:1;transform:none}
 }
-@media (max-width:600px){.tags span,.d-body .tags span{font-size:12.5px;padding:4px 8px}.badge span{font-size:12px}.chip sup{font-size:12px}.kbtn,.gh{width:44px;height:44px;justify-content:center}.brand{min-height:44px}h1 em{margin-right:.08em}.feat .thumbs button{width:64px}.stat span{font-size:13.5px}.eyebrow{font-size:12px}}
+@media (max-width:600px){.tags span,.d-body .tags span{font-size:12.5px;padding:4px 8px}.badge span{font-size:12px}.chip sup{font-size:12px}.kbtn,.gh{width:44px;height:44px;justify-content:center}.brand{min-height:44px}h1 em{margin-right:.08em}.stat span{font-size:13.5px}.eyebrow{font-size:12px}}
 </style>
 </head>
 <body>
@@ -293,7 +271,6 @@ dialog::backdrop{background:rgba(3,4,7,.72);backdrop-filter:blur(10px);-webkit-b
   <div class="bar">
     <a class="brand" href="#top" aria-label="Arry Smivvers Studios – nach oben"><span class="mark">A</span>Arry Smivvers <small>Studios</small></a>
     <nav aria-label="Hauptnavigation">
-      <a href="#highlights">Highlights</a>
       <a href="#projekte">Projekte</a>
       <a href="#zeitleiste">Zeitleiste</a>
     </nav>
@@ -307,18 +284,18 @@ dialog::backdrop{background:rgba(3,4,7,.72);backdrop-filter:blur(10px);-webkit-b
     <div class="mosaic" id="mosaic" aria-hidden="true"></div>
     <div class="wrap inner">
       <div class="hero-tags"><span class="eyebrow"><span class="dot"></span><span id="liveCount">13</span> Projekte live auf GitHub Pages</span><a class="ai-tag" href="#ki-hinweis" title="Diese Seite wurde mit KI erstellt">KI-generiert</a></div>
-      <h1 id="h1"><span class="line"><span>Spiele &amp; Tools,</span></span><span class="line"><span><em>direkt</em> im Browser.</span></span></h1>
+      <h1 id="h1"><span class="line"><span>Tools &amp; Spiele,</span></span><span class="line"><span><em>direkt</em> im Browser.</span></span></h1>
       <div class="hero-foot">
         <div>
-          <p class="lede">Ein 3D-Weltraum-Shooter, eine Rallye durchs Yosemite Valley auf echten Höhendaten, ein Fallblock-Puzzle in drei Dimensionen und dazu kleine, ehrliche Werkzeuge für jeden Tag. Alles startet ohne Installation.</p>
+          <p class="lede">Kleine, ehrliche Werkzeuge für jeden Tag: Markdown schreiben, QR-Codes offline erzeugen, Emoji finden, Zeit messen und den nächsten Sonnenuntergang kennen. Und für die Pause zwischendurch gibt es Spiele vom 3D-Shooter bis zum Flipper. Alles startet sofort, ohne Installation.</p>
           <div class="ctas">
             <a class="btn primary" href="#projekte">Alle Projekte ansehen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
             <button class="btn" id="random" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/></svg>Zufallsspiel starten</button>
           </div>
         </div>
         <div class="stats" role="list">
-          <div class="stat" role="listitem"><b data-count="8">8</b><span>Spiele</span></div>
           <div class="stat" role="listitem"><b data-count="5">5</b><span>Werkzeuge</span></div>
+          <div class="stat" role="listitem"><b data-count="8">8</b><span>Spiele</span></div>
           <div class="stat" role="listitem"><b data-count="3">3</b><span>in echtem 3D</span></div>
           <div class="stat" role="listitem"><b data-count="0">0</b><span>Installationen</span></div>
         </div>
@@ -329,21 +306,11 @@ dialog::backdrop{background:rgba(3,4,7,.72);backdrop-filter:blur(10px);-webkit-b
 
   <div class="ticker" aria-hidden="true"><div class="track" id="ticker"></div></div>
 
-  <section class="sec" id="highlights" aria-labelledby="hl">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><span class="idx">01 / Highlights</span><h2 id="hl">Die großen Drei.</h2></div>
-        <p>Drei Spiele in echtem 3D: ein Shooter mit prozeduralen Modellen, eine Rallye auf realen Geodaten und ein Puzzle in reinem WebGL.</p>
-      </div>
-      <div class="feat-list" id="featured"></div>
-    </div>
-  </section>
-
   <section class="sec" id="projekte" aria-labelledby="pj">
     <div class="wrap">
       <div class="sec-head">
-        <div><span class="idx">02 / Index</span><h2 id="pj">Alle Projekte.</h2></div>
-        <p>Karte anklicken für Details, Steuerung und Screenshots. Oder direkt über „Spielen“ starten.</p>
+        <div><span class="idx">01 / Index</span><h2 id="pj">Alle Projekte.</h2></div>
+        <p>Karte anklicken für Details, Steuerung und Screenshots. Oder direkt über „Öffnen“ bzw. „Spielen“ starten.</p>
       </div>
       <div class="toolbar" role="search">
         <div class="chips" id="chips" role="group" aria-label="Filter"></div>
@@ -373,7 +340,7 @@ dialog::backdrop{background:rgba(3,4,7,.72);backdrop-filter:blur(10px);-webkit-b
   <section class="sec" id="zeitleiste" aria-labelledby="zl">
     <div class="wrap">
       <div class="sec-head">
-        <div><span class="idx">03 / Zeitleiste</span><h2 id="zl">2026, Projekt für Projekt.</h2></div>
+        <div><span class="idx">02 / Zeitleiste</span><h2 id="zl">2026, Projekt für Projekt.</h2></div>
         <p>Vom ersten Single-File-Spiel im März bis zum 3D-Shooter mit Build-Pipeline im Dezember.</p>
       </div>
     </div>
@@ -384,7 +351,7 @@ dialog::backdrop{background:rgba(3,4,7,.72);backdrop-filter:blur(10px);-webkit-b
 <footer>
   <div class="wrap outro">
     <div class="l">
-      <span class="idx">04 / Weiter</span>
+      <span class="idx">03 / Weiter</span>
       <h2>Einfach<br><em>loslegen.</em></h2>
       <div class="ctas">
         <button class="btn primary" id="random2" type="button">Zufallsspiel starten</button>
@@ -413,70 +380,6 @@ dialog::backdrop{background:rgba(3,4,7,.72);backdrop-filter:blur(10px);-webkit-b
 const GH = 'https://github.com/Harry-Smivvers/';
 const PG = 'https://harry-smivvers.github.io/';
 const P = [
-  { id:'countervoid', name:'COUNTERVOID', c:'#38e8ff', kind:'game', tags:['3D','Spiel','Mobil','PWA'],
-    tagline:'2.5D-Weltraum-Shooter',
-    short:'Horizontal-Shmup in echtem 3D mit prozeduralen Modellen, Bloom, Bossen und Synthwave-Soundtrack.',
-    desc:'Die Spiellogik läuft auf einer 2D-Ebene, alles andere ist echtes 3D: prozedural erzeugte Modelle, Bloom und Parallax-Tiefe. Das Schiff steht rechts und feuert nach links, die Leere drängt von links heran. Jeder Sektor hat sechs Wellen, dann folgt ein Warp-Sprung mit neuer Farbstimmung.',
-    facts:['Sektor = 6 Wellen mit Mini-Boss WARDEN und den Bossen VOID TITAN und HIVE CARRIER','Kombo bis x8, Graze-Bonus, Score-Kristalle und Overdrive-Dauerfeuer','Tastatur, Gamepad und Touch auf dem Smartphone, als PWA installierbar','≤ 95 Draw Calls, 0,2–0,6 ms CPU pro Frame, keine externen Grafik- oder Audio-Assets'],
-    controls:[['WASD / Pfeile','bewegen'],['Leertaste','feuern'],['Shift','Fokus: langsam, Hitbox sichtbar'],['B','Bombe'],['P / Esc','Pause'],['M · F','Ton · Vollbild']],
-    tech:['TypeScript','Three.js','Vite','Web Audio','Playwright'],
-    img:['countervoid','countervoid-boss','countervoid-menu'], repo:'CounterVoid', url:'CounterVoid/', date:'2026-12-01', featured:1 },
-  { id:'racer3d', name:'Yosemite Rally 3D', c:'#ff7a2f', kind:'game', tags:['3D','Spiel'],
-    tagline:'Rallye durchs Yosemite Valley',
-    short:'7,7 km Valley Loop auf echten Höhendaten und OpenStreetMap-Straßen, mit Garage, Wetter und Tageszeit.',
-    desc:'Ein Rundkurs durch das echte Yosemite Valley: Das Gelände stammt aus Höhendaten (USGS 3DEP, SRTM), Straßen und Merced River aus OpenStreetMap. In der Garage wählst du Fahrzeug und Lackierung, beim Einrichten des Rennens Tageszeit, Wetter und Runden.',
-    facts:['Valley Loop über Northside, Southside und El Capitan Drive, 7,7 km','Terrain aus Terrain Tiles on AWS, Straßen © OpenStreetMap-Mitwirkende','Garage mit Fahrzeug und Lackierung, Tageszeit, Wetter, Rundenzahl','Gegnerfeld, Minimap, Bestzeit und Tacho; Texturen von Poly Haven (CC0)'],
-    controls:[['Pfeile / WASD','Gas, Bremse, Lenken'],['Pause-Taste','oben rechts im HUD']],
-    tech:['JavaScript','Three.js r128','Post-Processing','OSM','DEM'],
-    img:['racer3d','racer3d-menu'], repo:'Racer3D', url:'Racer3D/', date:'2026-12-01', featured:2 },
-  { id:'tiefenblock', name:'Tiefenblock 3D', c:'#4d8dff', kind:'game', tags:['3D','Spiel','Mobil','Offline'],
-    tagline:'Fallende Blöcke, endlich mit Tiefe.',
-    short:'Das Fallblock-Puzzle in voller Tiefe: 18 Polywürfel, 5×5×20-Grube, Rotation um drei Achsen.',
-    desc:'Statt flacher Viererblöcke stapelst du 3D-Polywürfel in eine 5×5×20-Grube. Eine Ebene verschwindet nur, wenn jede Zelle gefüllt ist. Gerendert wird mit roh geschriebenem WebGL: keine Bibliothek, kein Build-Schritt.',
-    facts:['18 unterschiedliche 3D-Formen, Rotation um X, Y und Z','Geisterteil, Wireframe-Modus und Füllstandsanzeige aller 20 Ebenen','Fallzeit von 0,5 s bis 30 s einstellbar, einmaliges Undo','Handgeschriebene Matrizen und GLSL, MIT-Lizenz'],
-    controls:[['← → ↑ ↓','bewegen (X / Z)'],['W/S · A/D · Q/E','um X · Y · Z drehen'],['Leertaste','Hard Drop'],['U · N','Undo · Teil überspringen'],['G','Wireframe / Solid'],['P / Esc','Pause']],
-    tech:['Raw WebGL','GLSL','Vanilla JS','0 Abhängigkeiten'],
-    img:['blockout'], repo:'blockout', url:'blockout/', date:'2026-04-03', featured:3 },
-  { id:'blockfall', name:'Blockfall', c:'#f5c542', kind:'game', tags:['Spiel','Mobil','PWA','Offline'],
-    tagline:'Fallende Blöcke, gebaut fürs Smartphone',
-    short:'Fallblock-Puzzle für das Hochformat, mit Hold, fünf Vorschausteinen, Undo und Musik, die mit dem Tempo dichter wird.',
-    desc:'Optimiert für Smartphones im Hochformat und ebenso per Tastatur spielbar. Reines HTML, CSS und JavaScript ohne Abhängigkeiten und ohne Build-Schritt. Als Web-App installierbar und offline spielbar.',
-    facts:['Wischgesten: seitlich verschieben, nach unten führen, schnell wischen zum Ablegen','Hold, fünf Vorschausteine, Undo und einstellbares Tempo','Landevorschau, automatische Temposteigerung alle 10 Reihen','Musik wird mit dem Tempo dichter, Service Worker für Offline-Betrieb'],
-    controls:[['Wischen','bewegen und ablegen'],['Dreh-Zonen','links / rechts drehen'],['Tastatur','Pfeile und Leertaste']],
-    tech:['HTML','CSS','JavaScript','PWA','Service Worker'],
-    img:['blockfall'], portrait:true, repo:'Blockfall', url:'Blockfall/', date:'2026-11-25' },
-  { id:'pinball', name:'Neon Pinball', c:'#ff3d8b', kind:'game', tags:['Spiel'],
-    tagline:'Flippern im Neonlicht',
-    short:'Leuchtender Flipper mit Bumpern, Rampen, Plunger und Tilt.',
-    desc:'Ein Flippertisch im Neon-Look: Kugel mit dem Plunger einschießen, Bumper treffen, Punkte sammeln. Wer zu stark rüttelt, riskiert den Tilt.',
-    facts:['Bumper mit Punkt-Pop-ups und Glow-Effekten','Plunger mit gehaltener Taste aufladen','Tilt-Funktion und Highscore-Anzeige','Created by Arry Smivvers Studios'],
-    controls:[['Shift links / rechts','Flipper'],['↓ halten','Plunger'],['T','Tilt'],['Leertaste / P / Esc','Pause']],
-    tech:['Canvas','JavaScript','Single File'],
-    img:['neon-pinball'], repo:'neon-pinball', url:'neon-pinball/', date:'2026-05-14' },
-  { id:'mauerbrecher', name:'Mauerbrecher', c:'#3fa9ff', kind:'game', tags:['Spiel','Mobil'],
-    tagline:'Ziegel, Ball und jede Menge Power-ups',
-    short:'Klassiker mit BIG-Schläger, Multiball, Schutzwand, heißen Kugeln und Extraleben.',
-    desc:'Steine mit Spezialfähigkeiten: BIG vergrößert den Schläger, Ball bringt zusätzliche Kugeln, Wall zieht eine Schutzwand ein, HOT macht den Ball glühend, Herzen geben Extraleben. Das Tempo lässt sich jederzeit regeln. Es gibt auch eine horizontale Variante.',
-    facts:['Power-ups: BIG, Ball, Wall, HOT und Extraleben','Geschwindigkeit live per + und − anpassbar','Touch-Leiste mit Links, Rechts, HIT, Pause und Wall','Zusätzlich als horizontale Variante spielbar'],
-    controls:[['← →','Schläger bewegen'],['↑ / Tippen','Ball starten (HIT)'],['+ / −','Tempo']],
-    tech:['Canvas','JavaScript','Web Audio'],
-    img:['breakout'], repo:'Breakout', url:'Breakout/', extra:['Horizontale Variante','Breakout/breaktout_horizontal.html'], date:'2026-04-18' },
-  { id:'giovanni', name:'GIOVANNI', c:'#ffd23f', kind:'game', tags:['Spiel','Mobil'],
-    tagline:'Ein 8-Bit-Jump-’n’-Run',
-    short:'Hüpfen, Fragezeichen-Blöcke, Münzen und Leben. Mit Spielstand und Musik.',
-    desc:'Ein Jump ’n’ Run im 8-Bit-Stil von Arry Smivvers Studios. Laufen, springen, Fragezeichen-Blöcke anstoßen und Münzen sammeln. Der Spielstand lässt sich speichern, auf dem Handy gibt es Touch-Tasten.',
-    facts:['Level mit Leben-, Münz- und Punkteanzeige','Spielstand speichern und laden','Musik an- und abschaltbar','Touch-Steuerung mit Sprung-Taste, Hinweis für Querformat'],
-    controls:[['← →','laufen'],['↑ / Leertaste','springen'],['↓','ducken'],['II','Pause']],
-    tech:['Canvas','JavaScript','Single File'],
-    img:['giovanni'], repo:'Giovanni', url:'Giovanni/', date:'2026-07-11' },
-  { id:'vier-in-einer-reihe', name:'Vier in einer Reihe', c:'#ff5a5a', kind:'game', tags:['Spiel','Mobil','Offline'],
-    tagline:'Gegen eine Minimax-KI',
-    short:'Vier in einer Reihe gegen den Computer. Die Suchtiefe der KI bestimmst du selbst.',
-    desc:'Die KI rechnet mit Minimax und Alpha-Beta-Pruning. Die Suchtiefe ist zugleich die Schwierigkeit: Tiefe 5 ist der Standard, ab 7 wird es ernst. Eine einzige HTML-Datei, voll per Tastatur oder Touch spielbar, mit Zwerg-Maskottchen.',
-    facts:['Minimax mit Alpha-Beta-Pruning, Tiefe 1 bis 8+','Farbe und Anzugsrecht wählbar','Schwierigkeit mitten im Spiel änderbar','Fallanimation mit Abprallen, Siegerreihe wird hervorgehoben'],
-    controls:[['← →','Spalte wählen'],['Enter / Leertaste','Stein werfen'],['↑','Menü']],
-    tech:['HTML','JavaScript','Minimax','Single File'],
-    img:['4gewinnt'], repo:'4gewinnt', url:'4gewinnt/', date:'2026-03-31' },
   { id:'md-editor', name:'Markdown-Editor', c:'#5b8cff', kind:'tool', tags:['Werkzeug','Offline'],
     tagline:'Quelle und Vorschau, beide editierbar',
     short:'Links Markdown, rechts formatiert. Beide Seiten bleiben synchron, mit Inhaltsverzeichnis und Tabellen-Werkzeugen.',
@@ -517,6 +420,70 @@ const P = [
     controls:[],
     tech:['HTML','JavaScript','Astronomie'],
     img:['sonnenzeit'], repo:'stopwatch', url:'stopwatch/sonnenzeit.html', date:'2026-05-30', sub:true },
+  { id:'countervoid', name:'COUNTERVOID', c:'#38e8ff', kind:'game', tags:['3D','Spiel','Mobil','PWA'],
+    tagline:'2.5D-Weltraum-Shooter',
+    short:'Horizontal-Shmup in echtem 3D mit prozeduralen Modellen, Bloom, Bossen und Synthwave-Soundtrack.',
+    desc:'Die Spiellogik läuft auf einer 2D-Ebene, alles andere ist echtes 3D: prozedural erzeugte Modelle, Bloom und Parallax-Tiefe. Das Schiff hält links die Stellung und feuert nach rechts in die anrückende Leere. Jeder Sektor hat sechs Wellen, dann folgt ein Warp-Sprung mit neuer Farbstimmung.',
+    facts:['Sektor = 6 Wellen mit Mini-Boss WARDEN und den Bossen VOID TITAN und HIVE CARRIER','Kombo bis x8, Graze-Bonus, Score-Kristalle und Overdrive-Dauerfeuer','Tastatur, Gamepad und Touch auf dem Smartphone, als PWA installierbar','≤ 95 Draw Calls, 0,2–0,6 ms CPU pro Frame, keine externen Grafik- oder Audio-Assets'],
+    controls:[['WASD / Pfeile','bewegen'],['Leertaste','feuern'],['Shift','Fokus: langsam, Hitbox sichtbar'],['B','Bombe'],['P / Esc','Pause'],['M · F','Ton · Vollbild']],
+    tech:['TypeScript','Three.js','Vite','Web Audio','Playwright'],
+    img:['countervoid-fight','countervoid-boss','countervoid-menu'], repo:'CounterVoid', url:'CounterVoid/', date:'2026-12-01' },
+  { id:'racer3d', name:'Yosemite Rally 3D', c:'#ff7a2f', kind:'game', tags:['3D','Spiel'],
+    tagline:'Rallye durchs Yosemite Valley',
+    short:'7,7 km Valley Loop auf echten Höhendaten und OpenStreetMap-Straßen, mit Garage, Wetter und Tageszeit.',
+    desc:'Ein Rundkurs durch das echte Yosemite Valley: Das Gelände stammt aus Höhendaten (USGS 3DEP, SRTM), Straßen und Merced River aus OpenStreetMap. In der Garage wählst du Fahrzeug und Lackierung, beim Einrichten des Rennens Tageszeit, Wetter und Runden.',
+    facts:['Valley Loop über Northside, Southside und El Capitan Drive, 7,7 km','Terrain aus Terrain Tiles on AWS, Straßen © OpenStreetMap-Mitwirkende','Garage mit Fahrzeug und Lackierung, Tageszeit, Wetter, Rundenzahl','Gegnerfeld, Minimap, Bestzeit und Tacho; Texturen von Poly Haven (CC0)'],
+    controls:[['Pfeile / WASD','Gas, Bremse, Lenken'],['Pause-Taste','oben rechts im HUD']],
+    tech:['JavaScript','Three.js r128','Post-Processing','OSM','DEM'],
+    img:['racer3d','racer3d-menu'], repo:'Racer3D', url:'Racer3D/', date:'2026-12-01' },
+  { id:'tiefenblock', name:'Tiefenblock 3D', c:'#4d8dff', kind:'game', tags:['3D','Spiel','Mobil','Offline'],
+    tagline:'Fallende Blöcke, endlich mit Tiefe.',
+    short:'Das Fallblock-Puzzle in voller Tiefe: 18 Polywürfel, 5×5×20-Grube, Rotation um drei Achsen.',
+    desc:'Statt flacher Viererblöcke stapelst du 3D-Polywürfel in eine 5×5×20-Grube. Eine Ebene verschwindet nur, wenn jede Zelle gefüllt ist. Gerendert wird mit roh geschriebenem WebGL: keine Bibliothek, kein Build-Schritt.',
+    facts:['18 unterschiedliche 3D-Formen, Rotation um X, Y und Z','Geisterteil, Wireframe-Modus und Füllstandsanzeige aller 20 Ebenen','Fallzeit von 0,5 s bis 30 s einstellbar, einmaliges Undo','Handgeschriebene Matrizen und GLSL, MIT-Lizenz'],
+    controls:[['← → ↑ ↓','bewegen (X / Z)'],['W/S · A/D · Q/E','um X · Y · Z drehen'],['Leertaste','Hard Drop'],['U · N','Undo · Teil überspringen'],['G','Wireframe / Solid'],['P / Esc','Pause']],
+    tech:['Raw WebGL','GLSL','Vanilla JS','0 Abhängigkeiten'],
+    img:['blockout'], repo:'blockout', url:'blockout/', date:'2026-04-03' },
+  { id:'blockfall', name:'Blockfall', c:'#f5c542', kind:'game', tags:['Spiel','Mobil','PWA','Offline'],
+    tagline:'Fallende Blöcke, gebaut fürs Smartphone',
+    short:'Fallblock-Puzzle für das Hochformat, mit Hold, fünf Vorschausteinen, Undo und Musik, die mit dem Tempo dichter wird.',
+    desc:'Optimiert für Smartphones im Hochformat und ebenso per Tastatur spielbar. Reines HTML, CSS und JavaScript ohne Abhängigkeiten und ohne Build-Schritt. Als Web-App installierbar und offline spielbar.',
+    facts:['Wischgesten: seitlich verschieben, nach unten führen, schnell wischen zum Ablegen','Hold, fünf Vorschausteine, Undo und einstellbares Tempo','Landevorschau, automatische Temposteigerung alle 10 Reihen','Musik wird mit dem Tempo dichter, Service Worker für Offline-Betrieb'],
+    controls:[['Wischen','bewegen und ablegen'],['Dreh-Zonen','links / rechts drehen'],['Tastatur','Pfeile und Leertaste']],
+    tech:['HTML','CSS','JavaScript','PWA','Service Worker'],
+    img:['blockfall'], portrait:true, repo:'Blockfall', url:'Blockfall/', date:'2026-11-25' },
+  { id:'pinball', name:'Neon Pinball', c:'#ff3d8b', kind:'game', tags:['Spiel'],
+    tagline:'Flippern im Neonlicht',
+    short:'Leuchtender Flipper mit Bumpern, Rampen, Plunger und Tilt.',
+    desc:'Ein Flippertisch im Neon-Look: Kugel mit dem Plunger einschießen, Bumper treffen, Punkte sammeln. Wer zu stark rüttelt, riskiert den Tilt.',
+    facts:['Bumper mit Punkt-Pop-ups und Glow-Effekten','Plunger mit gehaltener Taste aufladen','Tilt-Funktion und Highscore-Anzeige','Created by Arry Smivvers Studios'],
+    controls:[['Shift links / rechts','Flipper'],['↓ halten','Plunger'],['T','Tilt'],['Leertaste / P / Esc','Pause']],
+    tech:['Canvas','JavaScript','Single File'],
+    img:['neon-pinball'], repo:'neon-pinball', url:'neon-pinball/', date:'2026-05-14' },
+  { id:'mauerbrecher', name:'Mauerbrecher', c:'#3fa9ff', kind:'game', tags:['Spiel','Mobil'],
+    tagline:'Ziegel, Ball und jede Menge Power-ups',
+    short:'Klassiker mit BIG-Schläger, Multiball, Schutzwand, heißen Kugeln und Extraleben.',
+    desc:'Steine mit Spezialfähigkeiten: BIG vergrößert den Schläger, Ball bringt zusätzliche Kugeln, Wall zieht eine Schutzwand ein, HOT macht den Ball glühend, Herzen geben Extraleben. Das Tempo lässt sich jederzeit regeln. Es gibt auch eine horizontale Variante.',
+    facts:['Power-ups: BIG, Ball, Wall, HOT und Extraleben','Geschwindigkeit live per + und − anpassbar','Touch-Leiste mit Links, Rechts, HIT, Pause und Wall','Zusätzlich als horizontale Variante spielbar'],
+    controls:[['← →','Schläger bewegen'],['↑ / Tippen','Ball starten (HIT)'],['+ / −','Tempo']],
+    tech:['Canvas','JavaScript','Web Audio'],
+    img:['breakout'], repo:'Breakout', url:'Breakout/', extra:['Horizontale Variante','Breakout/breaktout_horizontal.html'], date:'2026-04-18' },
+  { id:'giovanni', name:'GIOVANNI', c:'#ffd23f', kind:'game', tags:['Spiel','Mobil'],
+    tagline:'Ein 8-Bit-Jump-’n’-Run',
+    short:'Hüpfen, Fragezeichen-Blöcke, Münzen und Leben. Mit Spielstand und Musik.',
+    desc:'Ein Jump ’n’ Run im 8-Bit-Stil von Arry Smivvers Studios. Laufen, springen, Fragezeichen-Blöcke anstoßen und Münzen sammeln. Der Spielstand lässt sich speichern, auf dem Handy gibt es Touch-Tasten.',
+    facts:['Level mit Leben-, Münz- und Punkteanzeige','Spielstand speichern und laden','Musik an- und abschaltbar','Touch-Steuerung mit Sprung-Taste, Hinweis für Querformat'],
+    controls:[['← →','laufen'],['↑ / Leertaste','springen'],['↓','ducken'],['II','Pause']],
+    tech:['Canvas','JavaScript','Single File'],
+    img:['giovanni'], repo:'Giovanni', url:'Giovanni/', date:'2026-07-11' },
+  { id:'vier-in-einer-reihe', name:'Vier in einer Reihe', c:'#ff5a5a', kind:'game', tags:['Spiel','Mobil','Offline'],
+    tagline:'Gegen eine Minimax-KI',
+    short:'Vier in einer Reihe gegen den Computer. Die Suchtiefe der KI bestimmst du selbst.',
+    desc:'Die KI rechnet mit Minimax und Alpha-Beta-Pruning. Die Suchtiefe ist zugleich die Schwierigkeit: Tiefe 5 ist der Standard, ab 7 wird es ernst. Eine einzige HTML-Datei, voll per Tastatur oder Touch spielbar, mit Zwerg-Maskottchen.',
+    facts:['Minimax mit Alpha-Beta-Pruning, Tiefe 1 bis 8+','Farbe und Anzugsrecht wählbar','Schwierigkeit mitten im Spiel änderbar','Fallanimation mit Abprallen, Siegerreihe wird hervorgehoben'],
+    controls:[['← →','Spalte wählen'],['Enter / Leertaste','Stein werfen'],['↑','Menü']],
+    tech:['HTML','JavaScript','Minimax','Single File'],
+    img:['4gewinnt'], repo:'4gewinnt', url:'4gewinnt/', date:'2026-03-31' },
 ];
 
 const $ = (s, r=document) => r.querySelector(s);
@@ -549,50 +516,8 @@ const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
   $('#ticker').innerHTML = html + html;
 })();
 
-/* ---- Featured ---- */
-(() => {
-  const f = P.filter(p => p.featured).sort((a, b) => a.featured - b.featured);
-  $('#featured').innerHTML = f.map((p, i) => `
-    <article class="feat" style="--c:${p.c}" data-id="${p.id}">
-      <div class="media">
-        ${p.img.map((n, j) => `<img class="${j ? '' : 'on'}" src="${src(n)}" alt="${esc(p.name)}, Screenshot ${j + 1}" loading="lazy" decoding="async">`).join('')}
-        ${p.img.length > 1 ? `<div class="thumbs" role="group" aria-label="Screenshots">${p.img.map((n, j) => `<button type="button" aria-pressed="${!j}" aria-label="Screenshot ${j + 1}"><img src="${src(n, true)}" alt=""></button>`).join('')}</div>` : ''}
-      </div>
-      <div class="body">
-        <span class="no">0${i + 1} — ${p.tags.join(' · ')}</span>
-        <h3>${esc(p.name)}</h3>
-        <p class="tag">${esc(p.tagline)}</p>
-        <p class="desc">${esc(p.desc)}</p>
-        <ul class="facts">${p.facts.slice(0, 3).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-        <div class="actions">
-          <a class="btn c" href="${live(p)}" target="_blank" rel="noopener">Jetzt spielen ${ARROW}</a>
-          <button class="btn" type="button" data-open="${p.id}">Details</button>
-          <a class="btn" href="${repo(p)}" target="_blank" rel="noopener" aria-label="Quellcode von ${esc(p.name)} auf GitHub">${CODE} Code</a>
-        </div>
-      </div>
-    </article>`).join('');
-  document.querySelectorAll('.feat').forEach(el => {
-    const imgs = el.querySelectorAll('.media > img'), btns = el.querySelectorAll('.thumbs button');
-    let cur = 0, timer;
-    const show = k => { cur = k; imgs.forEach((im, j) => im.classList.toggle('on', j === k)); btns.forEach((b, j) => b.setAttribute('aria-pressed', j === k)); };
-    btns.forEach((b, j) => b.addEventListener('click', () => { show(j); clearInterval(timer); }));
-    if (imgs.length > 1 && !reduce) timer = setInterval(() => show((cur + 1) % imgs.length), 4200);
-  });
-  // stacking: scale down earlier cards as later ones slide over
-  if (!reduce && innerWidth > 980) {
-    const cards = [...document.querySelectorAll('.feat')];
-    const onScroll = () => cards.forEach((c, i) => {
-      const next = cards[i + 1]; if (!next) return;
-      const r = next.getBoundingClientRect(), top = c.getBoundingClientRect().top;
-      const t = Math.min(1, Math.max(0, 1 - (r.top - top) / innerHeight));
-      c.style.transform = `scale(${1 - t * .05})`; c.style.filter = `brightness(${1 - t * .45})`;
-    });
-    addEventListener('scroll', onScroll, { passive: true }); onScroll();
-  }
-})();
-
 /* ---- Grid ---- */
-const FILTERS = [['Alle', () => true], ['Spiele', p => p.kind === 'game'], ['Werkzeuge', p => p.kind === 'tool'], ['3D', p => p.tags.includes('3D')], ['Mobil', p => p.tags.includes('Mobil')], ['Offline', p => p.tags.includes('Offline') || p.tags.includes('PWA')]];
+const FILTERS = [['Alle', () => true], ['Werkzeuge', p => p.kind === 'tool'], ['Spiele', p => p.kind === 'game'], ['3D', p => p.tags.includes('3D')], ['Mobil', p => p.tags.includes('Mobil')], ['Offline', p => p.tags.includes('Offline') || p.tags.includes('PWA')]];
 let fIdx = 0;
 function cardHTML(p) {
   const n = p.img[0];
